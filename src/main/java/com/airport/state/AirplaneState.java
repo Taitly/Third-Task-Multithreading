@@ -2,7 +2,7 @@ package com.airport.state;
 
 import com.airport.entity.Airplane;
 import com.airport.exception.AirportException;
-import com.airport.resource.Airport;
+import com.airport.facility.Airport;
 
 public interface AirplaneState {
 

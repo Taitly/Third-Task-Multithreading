@@ -1,4 +1,4 @@
-package com.airport.resource;
+package com.airport.facility;
 
 import com.airport.entity.Airplane;
 import com.airport.exception.AirportException;

@@ -1,7 +1,7 @@
 package com.airport.entity;
 
 import com.airport.exception.AirportException;
-import com.airport.resource.Airport;
+import com.airport.facility.Airport;
 import com.airport.state.AirplaneState;
 import com.airport.state.ArrivingState;
 import com.airport.state.DepartedState;

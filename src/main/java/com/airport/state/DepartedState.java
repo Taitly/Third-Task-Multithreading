@@ -1,7 +1,7 @@
 package com.airport.state;
 
 import com.airport.entity.Airplane;
-import com.airport.resource.Airport;
+import com.airport.facility.Airport;
 
 public class DepartedState implements AirplaneState {
 

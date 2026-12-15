@@ -3,7 +3,7 @@ package com.airport.state;
 import com.airport.entity.Airplane;
 import com.airport.entity.Gate;
 import com.airport.exception.AirportException;
-import com.airport.resource.Airport;
+import com.airport.facility.Airport;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 

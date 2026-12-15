@@ -6,7 +6,7 @@ import com.airport.exception.AirportException;
 import com.airport.reader.AirportData;
 import com.airport.reader.AirportDataReader;
 import com.airport.reader.AirplaneData;
-import com.airport.resource.Airport;
+import com.airport.facility.Airport;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
