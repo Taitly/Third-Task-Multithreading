@@ -14,10 +14,10 @@ public class ServicingState implements AirplaneState {
     public void handle(Airport airport, Airplane airplane) throws AirportException {
         try {
             if (airplane.getToDisembark() > 0) {
-                airport.disembark(airplane, airplane.getToDisembark());
+                airport.getTerminal().disembark(airplane, airplane.getToDisembark());
             }
             if (airplane.getToBoard() > 0) {
-                airport.board(airplane, airplane.getToBoard());
+                airport.getTerminal().board(airplane, airplane.getToBoard());
             }
         } finally {
             airport.releaseGate(airplane, airplane.getCurrentGate());
